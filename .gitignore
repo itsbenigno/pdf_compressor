@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Swift / Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+
+# Build outputs
+dist/
+*.app/
+*.dmg
+
+# Local test files (prevent accidental commit of private PDFs)
+pdf_test/
+*_compressed.pdf
